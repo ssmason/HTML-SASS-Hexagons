@@ -206,4 +206,4 @@ Below is a preview of the final layout:
 After some updates reducing size of the icons on background and coloring the hexagons
 
 
-![Hexagon Layout Preview](./src/images/hexagons-screen-shot.png)
+![Hexagon Layout Preview](./src/images/hexagons-screen-shot-colored.png)
