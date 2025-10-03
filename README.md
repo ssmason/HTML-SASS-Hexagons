@@ -147,3 +147,58 @@ This ensures the layout is accessible to users who prefer less motion.
 - Background images are applied to individual hexagons for customization.  
 
 This structure provides a clean and flexible starting point for creating visually interesting layouts using only HTML, CSS, and SASS.
+
+---
+
+## Local Development
+
+To get started with this project locally, follow these steps:
+
+### 1. Clone the Repository
+```bash
+git clone https://github.com/ssmason/HTML-SASS-Hexagons.git HTML-SASS-Hexagons  
+cd HTML-SASS-Hexagons
+```
+
+### 2. Install Dependencies
+The project uses **Node.js** and **npm** to manage development dependencies such as Gulp and PostCSS.
+
+```bash
+npm install
+```
+
+### 3. Run the Development Build
+Start the development environment with automatic SASS compilation and BrowserSync:
+
+```bash
+npm run dev
+```
+
+This will:
+- Compile your SASS files into CSS.  
+- Watch for file changes.  
+- Automatically refresh your browser on save.
+
+### 4. Build for Production
+When you're ready to create an optimized build:
+
+```bash
+npm run build
+```
+
+This will generate minified CSS and prepare everything for deployment.
+
+---
+
+### Prerequisites
+Make sure you have the following installed:
+
+- [Node.js](https://nodejs.org/) (v14 or higher recommended)  
+- npm (comes with Node)  
+- A modern browser for testing
+
+## Preview
+
+Below is a preview of the final layout:
+
+![Hexagon Layout Preview](./src/images/hexagons-screen-shot.png)
