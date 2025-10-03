@@ -202,3 +202,8 @@ Make sure you have the following installed:
 Below is a preview of the final layout:
 
 ![Hexagon Layout Preview](./src/images/hexagons-screen-shot.png)
+
+After some updates reducing size of the icons on background and coloring the hexagons
+
+
+![Hexagon Layout Preview](./src/images/hexagons-screen-shot.png)

@@ -107,14 +107,16 @@ section {
         #hexagon11 { grid-area: 3 / 7 / span 2 / span 3; }
         #hexagon12 { grid-area: 5 / 7 / span 2 / span 3; }
 
-        #hexagon1 { background-image: url("./src/images/html5.png"); background-color:white;background-size: contain; background-repeat: no-repeat; background-position: center; }
-        #hexagon2 { background-image: url("./src/images/js.png"); background-color:white;background-size: contain;background-repeat: no-repeat; background-position: center; }
+        #hexagon1 { background-image: url("./src/images/html5-transparent.png"); background-color: #ffcc80;background-size: 50%; background-repeat: no-repeat; background-position: center; }
+        #hexagon2 { background-image: url("./src/images/js-transparent.png"); background-color:#fffaaa;background-size: 50%;background-repeat: no-repeat; background-position: center; }
+        #hexagon5 { background-image: url("./src/images/drupal-transparent.png"); background-color:#a2d6ff;background-size: 50%;background-repeat: no-repeat; background-position: center; }
+        #hexagon9 { background-image: url("./src/images/wp-transparent.png"); background-color:#87c5c7;background-size: 50%;background-repeat: no-repeat; background-position: center; }
+        #hexagon8 { background-image: url("./src/images/aws-transparent.png"); background-color:#f7dfb7;background-size: 50%;background-repeat: no-repeat; background-position: center; }
+        #hexagon4 { background-image: url("./src/images/phpmyadmin-transparent.png"); background-color:white;background-size: 50%;background-repeat: no-repeat; background-position: center; }
+        #hexagon11 { background-image: url("./src/images/shopify-transparent.png"); background-color:rgb(221, 249, 222);background-size: 50%;background-repeat: no-repeat; background-position: center; }
 
-        #hexagon5 { background-image: url("./src/images/drupal.png"); background-color:white;background-size: contain;background-repeat: no-repeat; background-position: center; }
-        #hexagon9 { background-image: url("./src/images/wp.png"); background-color:white;background-size: contain;background-repeat: no-repeat; background-position: center; }
-        #hexagon8 { background-image: url("./src/images/aws.png"); background-color:white;background-size: contain;background-repeat: no-repeat; background-position: center; }
-        #hexagon4 { background-image: url("./src/images/phpmyadmin.png"); background-color:white;background-size: contain;background-repeat: no-repeat; background-position: center; }
-        #hexagon11 { background-image: url("./src/images/shopify.png"); background-color:white;background-size: contain;background-repeat: no-repeat; background-position: center; }
+
+
 
         /* Reduce-motion respect */
         @media (prefers-reduced-motion: reduce) {
